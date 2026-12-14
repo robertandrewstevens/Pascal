@@ -1,0 +1,97 @@
+Pascal Applications for the Sciences: A Self-teaching Guide
+
+Richard E Crandall
+
+Contents
+
+Preface
+
+How to Use This Book
+
+1. Pascal Review
+
+Getting Started
+Elementary Syntax
+Writing Output
+Identifiers and Declarations
+Calculations in Pascal
+
+2. Mathematical Programming
+
+Motivation
+Sequences
+Series
+Approximating Limits
+Functions
+
+3. Equation Solving
+
+Computer Calculus?
+Derivatives
+Newton’s Method
+Differential Equations
+Vectors
+Matrices
+
+4. Probability Models
+
+Random Real Numbers
+Random Integers
+Monte Carlo Methods
+Statistics
+Histograms
+
+5. Modeling with Graphics
+
+Preparation
+Graphing of Functions
+Parametric Curves
+Three-Dimensional Graphics
+Versatility of Graphics
+
+6. Examples from Mathematics
+
+Complex Numbers
+Fourier series
+Linear Equations
+Recursive Functions and Procedures
+Precision Arithmetic
+Orthogonal Polynomials
+Special Functions
+Number Theory
+
+7. Examples from Chemistry
+
+Stoichiometry
+Reaction Models
+Solubility Calculations
+pH Calculations
+Titration
+Stereo Molecules
+Quantum Mechanical Calculations
+
+8. Examples from Physics
+
+Mechanics
+N-Body Problems
+Quantum Mechanics
+Scattering
+Solions
+
+9. Examples from Biology
+
+Population Genetics
+Community Ecology
+Biological Signal Processing
+
+Appendixes
+
+A. Graphics Libraries
+B. Matrix Library
+C. Statistics Library
+D. Special Functions Library
+E. Dynamic Models Library
+
+References
+
+Index
